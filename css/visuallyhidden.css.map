@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "",
+    "sources": [
+        "../scss/components/visuallyhidden.scss"
+    ],
+    "names": [],
+    "file": "visuallyhidden.css"
+}
